@@ -17,8 +17,8 @@ stacja_pogodowa wiki
 
 ## Steps to make everything:
 * [Linux on Desktop PC](https://github.com/CoderDojoPL/stacja_pogodowa/wiki/Linux-on-Desktop-PC)
-* [update firmware on Galileo]()
-* write OS image with Debian to SD-Card
-* test system on Galileo
+* [update firmware on Galileo](https://github.com/CoderDojoPL/stacja_pogodowa/wiki/Firmware-updating)
+* [write OS image with Debian to SD-Card](https://github.com/CoderDojoPL/stacja_pogodowa/wiki/write-OS-image-with-Debian-to-SD-Card)
+* [test system on Galileo](https://github.com/CoderDojoPL/stacja_pogodowa/wiki/Debian-system-test)
 * install additional packages 
 * configure system, test and run
