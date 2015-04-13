@@ -1,20 +1,23 @@
 stacja_pogodowa wiki
 
-## Elementy, jakie będziemy wykorzystywać:
+## We build our station from the following things:
 * Galileo gen 1
-* Czujniki
-1. DHT-22 (temperatura od -40 do +80 )
-2. BMP180 - cyfrowy barometr, czujnik ciśnienia I2C
-3. ML8511 - analogowy czujnik światła ultrafioletowego UV
+* Micro-SD Card 2 GB
+* Sensors
+1. MCP9700 (Temperature) - http://starter-kit.nettigo.eu/2010/how-to-measure-temperature-with-arduino-and-mcp9700/
+2. ML8511 (UV) - http://learn.sparkfun.com/tutorials/ml8511-uv-sensor-hookup-guide/using-the-ml8511
+3. MPX 41115A (Pressure) - http://www.tme.eu/pl/details/mpx4115a/czujniki-cisnienia/freescale-motorola/
+4. HIH-4000-002 (Humidity) - https://www.piekarz.pl/pl/?item=40413
+5. YL-83 (Rain sentitivity) - http://botland.com.pl/czujniki-wilgotnosci/1732-czujnik-opadow-deszczu-yl-83.html
 
-## Niezbędne oprogramowanie
-* Aktualizacja firmware do wersji 1.0.4: <https://downloadcenter.intel.com/download/24748>
-* Debian z projektu: <http://sourceforge.net/projects/galileodebian/>
-* System operacyjny, na którym będziemy działać (FREE_Desktop)
+## Software nedded
+* Intel galileo firmware 1.0.4: <https://downloadcenter.intel.com/download/24748>
+* Debian Operating System: <http://sourceforge.net/projects/galileodebian/>
+* Linux Operating system on desktop PC for preparing environment and control (FREE_Desktop)
 
-## Opis kolejnych etapów:
-* rozpakowanie sprzętu i przygotowanie firmware w Galileo
-* instalacja systemu Debian GNU/Linux na karcie SD
-* test działania systemu, aktualizacja systemu na karcie
-* 
-* 
+## Steps to make everything:
+* update firmware on Galileo
+* write OS image with Debian to SD-Card
+* test system on Galileo
+* install additional packages
+* configure system
