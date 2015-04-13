@@ -16,8 +16,8 @@ stacja_pogodowa wiki
 * Linux Operating system on desktop PC for preparing environment and control (FREE_Desktop) http://cyfrowaszkola.waw.pl/free_desktop-edukacyjny-remiks-dla-wszystkich/
 
 ## Steps to make everything:
-* Linux on Desktop PC
-* update firmware on Galileo
+* [Linux on Desktop PC](https://github.com/CoderDojoPL/stacja_pogodowa/wiki/Linux-on-Desktop-PC)
+* [update firmware on Galileo]()
 * write OS image with Debian to SD-Card
 * test system on Galileo
 * install additional packages 
