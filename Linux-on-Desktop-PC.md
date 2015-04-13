@@ -6,7 +6,8 @@ http://cyfrowaszkola.waw.pl/free_desktop-edukacyjny-remiks-dla-wszystkich/
 
 It has all software we nedd, especially :
 * GParted for partitioning
-* Arduino IDE 1.6 for Intel Galileo
+* Arduino IDE 1.5 for Intel Galileo with firmware update option
+* GTK Disk Dump utility for Image writing to SD-Card
 * Polish localization
 
 ![Desktop view](http://cyfrowaszkola.waw.pl/wp-content/uploads/2015/03/sd_pulpit_inex.png)
