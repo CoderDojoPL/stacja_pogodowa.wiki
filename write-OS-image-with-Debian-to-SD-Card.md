@@ -9,7 +9,7 @@ Of course as usually in UNIX systems, there is easiest way ;-) CLI:
 
 Just use a command:
 
-`dd if=/path/to/file.img of=/dev/sdX`
+`sudo dd if=/path/to/file.img of=/dev/sdX`
 
 Where /dev/sdX is your SD-Card.
 
