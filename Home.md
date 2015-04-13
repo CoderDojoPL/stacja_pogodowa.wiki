@@ -13,12 +13,12 @@ stacja_pogodowa wiki
 ## Software nedded
 * Intel galileo firmware 1.0.4: <https://downloadcenter.intel.com/download/24748>
 * Debian Operating System: <http://sourceforge.net/projects/galileodebian/>
-* Linux Operating system on desktop PC for preparing environment and control (FREE_Desktop)
+* Linux Operating system on desktop PC for preparing environment and control (FREE_Desktop) http://cyfrowaszkola.waw.pl/free_desktop-edukacyjny-remiks-dla-wszystkich/
 
 ## Steps to make everything:
 * Linux on Desktop PC
 * update firmware on Galileo
 * write OS image with Debian to SD-Card
 * test system on Galileo
-* install additional packages
-* configure system
+* install additional packages 
+* configure system, test and run
