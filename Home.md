@@ -16,6 +16,7 @@ stacja_pogodowa wiki
 * Linux Operating system on desktop PC for preparing environment and control (FREE_Desktop)
 
 ## Steps to make everything:
+* Linux on Desktop PC
 * update firmware on Galileo
 * write OS image with Debian to SD-Card
 * test system on Galileo
