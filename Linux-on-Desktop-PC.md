@@ -11,3 +11,5 @@ It has all software we nedd, especially :
 * Polish localization
 
 ![Desktop view](http://cyfrowaszkola.waw.pl/wp-content/uploads/2015/03/sd_pulpit_inex.png)
+
+Of course you can use any other Linux, any Mac, or even any Windows Machine. But our Wiki is focused on FREE_Desktop.
