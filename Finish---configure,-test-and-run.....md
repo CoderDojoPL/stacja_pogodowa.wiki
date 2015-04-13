@@ -1,9 +1,8 @@
 For the last we need to make some little changes.
 
 * copy files (over scp) to system to /opt directory to work with our hardware:
-    `root@coderdojo-galileo:/opt# ls -l
-
-    razem 164
+    `root@coderdojo-galileo:/opt# ls -l`
+    `razem 164`
 
     -rwxrwxr-x 1 root root   5059 kwi  7 20:46 01_create_rrd.sh
 
