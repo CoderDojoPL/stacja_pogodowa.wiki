@@ -5,7 +5,7 @@ We use image_writer, which is GUI for dd command. In Programy | System - Gtk Dis
 ![GTK Disk Dump](https://github.com/CoderDojoPL/stacja_pogodowa/blob/master/screenshots/gdiskdump.png)
 
 
-Of course as usually in UNIX systems, there is easiest way ;-) CLI:
+Of course, as usually in UNIX systems, there is easier way ;-) CLI:
 
 Just use a command:
 
