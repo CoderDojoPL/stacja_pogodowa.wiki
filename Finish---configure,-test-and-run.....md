@@ -13,8 +13,6 @@ For the last we need to make some little changes.
 
     -rw-rw-r-- 1 root root   1226 kwi  9 19:45 rrd_update.py
 
-    -rw-r--r-- 1 root root 129888 kwi 13 17:20 weather_station.rrd
-
 `
 * run 01_create_rrd.sh to make weather_station.rrd file - database
 * run python all_test.py to test if everything works:
